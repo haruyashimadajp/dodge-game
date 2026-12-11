@@ -95,6 +95,8 @@ dodge-game/
 ├── visuals-virus.js ← 曲⑦の見た目（緑のターミナル・ウイルスの粒子・エラー画面・ブルースクリーン）
 ├── style.css    ← 色やレイアウト（タイトル画面・ボタンの見た目）
 ├── the EmpErroR.mp3 / Re-Unknown_X.mp3 / Ongeki.mp3 ← 原曲の曲（Echoes.mp3・CirclePit.mp3 などそのほかの mp3 は、songs/〜-compose.py で作ったオリジナル曲）
+├── tools/       ← 試すための道具（自動でよけるボット・弾の多さ・画面の写真・重さ・曲のファイル作り）。使い方は CLAUDE.md
+├── CLAUDE.md    ← 次の作業（Claude の別のセッション）への引きつぎメモ（英語）
 └── MANUAL.md    ← この説明書
 ```
 

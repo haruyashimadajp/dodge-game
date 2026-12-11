@@ -60,6 +60,8 @@ Open `index.html` in a web browser.
 | File | Description |
 |------|-------------|
 | `index.html` | The page to open in a browser |
+| `CLAUDE.md` | Handoff notes for the next working session: pipeline, conventions, testing and publishing |
+| `tools/` | Test and build helpers: lookahead bot (`bot.cjs`), density gauge (`idle.cjs`), screenshots (`shots.cjs`), draw-time check (`perf.cjs`), and `song_assets.py` (wav → mp3 + env + score files) |
 | `game.js` | Game code — character, physics, collision, song select, and the bullet tools |
 | `songs/*.js` | One file per song: beat grid, sections (looks) and chart (bullets) |
 | `songs/*-env.js` | Per-band loudness of each song (generated), used by the audio-reactive visuals |
